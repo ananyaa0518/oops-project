@@ -1,0 +1,4 @@
+Book|101|The C++ Programming Language|Bjarne Stroustrup|1
+Laptop|201|XPS 13|9310|1
+Book|102|cpp|abc|1
+Book|1|fff|aaa|1
